@@ -1,0 +1,7 @@
+project_id = "dunbsetmjnzdoshabjbv"
+
+[functions.fetch-book-covers]
+verify_jwt = false
+
+[functions.generate-book-cover]
+verify_jwt = false
